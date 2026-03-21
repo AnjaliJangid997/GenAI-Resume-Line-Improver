@@ -1,6 +1,6 @@
 # AI Resume Line Improver
 
-This is a simple Generative AI beginner project built using Python.
+This project improves simple resume lines into professional resume bullet points using AI-style logic.
 
 ## Features
 - Improves normal resume lines
